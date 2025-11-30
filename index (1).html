@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Workshop3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div id="progress-container" aria-hidden="true">
+    <div id="progress-bar"></div>
+  </div>
+
+  <header id="hero">
+    <video autoplay loop muted id="video-background" poster="poster.jpg">
+      <source src="78aa7618-a4f1-4ddc-b886-87a13a4b1db5.mp4" type="video/mp4" />
+      <!-- If you don't have a video, remove the <video> block or add a poster image -->
+    </video>
+    <audio id="audio-track" controls loop>
+  <source src="YouCut_20251129_161006507_29112025.mp3" type="audio/mp3">
+</audio>
+
+
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <span class="logo">My Portfolio</span>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation" id="menu-button">
+        ☰
+      </button>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Roz Chaudhary</h1>
+      <p>>Frontend Developer & UI/UX Enthusiast</p>
+      <a href="#projects" class="btn">See my work</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="panel">
+      <div class="container">
+        <h2>About</h2>
+        <p>I am a Student from Herald. I am a front end as well as back end developer. I normally do html,css and JavaScript. But in some scenarios I also do Java and SQL and PHP.I am godly. No One in this world is above me.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="panel">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-row">
+          <div class="skill">HTML5</div>
+          <div class="skill">CSS3</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">Responsive Design</div>
+          <div class="skill">Accessibility</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="panel">
+      <div class="container">
+        <h2>Projects</h2>
+        <div id="projects-grid">
+          <!-- Example project cards -->
+          <article class="project-card">
+            <h3>Project One</h3>
+            <p>By using HTML, CSS, JS , I made a very beautiful app.</p>
+            <p><a href="#" class="btn small">View</a></p>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Two</h3>
+            <p>By using React,API, I made a weather app.</p>
+            <p><a href="#" class="btn small">View</a></p>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Three</h3>
+            <p>PHP, MySQL is used to make some app.</p>
+            <p><a href="#" class="btn small">View</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contact-form-id" novalidate>
+          <label for="name">Name <span aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+
+          <div id="form-message" role="status" aria-live="polite"></div>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+     <p id="Right">© 2025 Roz Chaudhary. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
